@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-label="Periastra Labs Architecture Pipeline and Verified Benchmark Comparison">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#14100b"/>
+      <stop offset="100%" stop-color="#090807"/>
+    </linearGradient>
+    <linearGradient id="goldBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d49b54"/>
+      <stop offset="100%" stop-color="#f4be57"/>
+    </linearGradient>
+    <linearGradient id="coralBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#b9483b"/>
+      <stop offset="100%" stop-color="#f87171"/>
+    </linearGradient>
+    <linearGradient id="emeraldBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2f856c"/>
+      <stop offset="100%" stop-color="#6ee7b7"/>
+    </linearGradient>
+    <filter id="dotGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- LEFT PANEL: Animated Certification Pipeline (640px) -->
+  <rect x="1" y="1" width="648" height="218" rx="14" fill="url(#cardBg)" stroke="#d49b54" stroke-opacity="0.35" stroke-width="1.3"/>
+  <text x="24" y="30" fill="#f4be57" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="1.1">CERTIFIED PHYSICS RUNTIME · SIGNAL-FLOW ARCHITECTURE</text>
+
+  <!-- Pipeline Connectors -->
+  <path id="fastPath" d="M 134,92 L 178,92 L 308,92 L 352,92 L 480,92 C 504,92 504,68 524,68" fill="none" stroke="#57bfa1" stroke-opacity="0.55" stroke-width="2"/>
+  <path id="oodPath" d="M 134,92 L 480,92 C 504,92 504,136 524,136" fill="none" stroke="#f4be57" stroke-opacity="0.55" stroke-width="2"/>
+  <path id="alLoop" d="M 578,162 C 578,196 244,196 244,126" fill="none" stroke="#f4be57" stroke-opacity="0.45" stroke-width="1.6" stroke-dasharray="5 4"/>
+
+  <!-- Pipeline Stage Boxes -->
+  <g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle">
+    <!-- Stage 1 -->
+    <rect x="22" y="64" width="112" height="56" rx="8" fill="#18130e" stroke="#d49b54" stroke-opacity="0.55"/>
+    <text x="78" y="88" fill="#f5efe6" font-size="12" font-weight="600">Design &amp; Pi</text>
+    <text x="78" y="106" fill="#a89b8c" font-family="ui-monospace, monospace" font-size="9.5">Buckingham lift</text>
+
+    <!-- Stage 2 -->
+    <rect x="178" y="64" width="130" height="56" rx="8" fill="#18130e" stroke="#f4be57" stroke-opacity="0.7"/>
+    <text x="243" y="88" fill="#fff4d6" font-size="12" font-weight="600">ResPNN + Pi_FVM</text>
+    <text x="243" y="106" fill="#f4be57" font-family="ui-monospace, monospace" font-size="9.5">1st-Law &lt;= 1e-14</text>
+
+    <!-- Stage 3 -->
+    <rect x="352" y="64" width="128" height="56" rx="8" fill="#18130e" stroke="#d49b54" stroke-opacity="0.6"/>
+    <text x="416" y="88" fill="#f5efe6" font-size="12" font-weight="600">Conformal Gate</text>
+    <text x="416" y="106" fill="#a89b8c" font-family="ui-monospace, monospace" font-size="9.5">r_PDE &lt; 0.5 ms</text>
+
+    <!-- Output 5A -->
+    <rect x="524" y="44" width="106" height="48" rx="8" fill="#0f1d19" stroke="#6ee7b7" stroke-opacity="0.75"/>
+    <text x="577" y="65" fill="#6ee7b7" font-size="11.5" font-weight="700">Fast Path</text>
+    <text x="577" y="81" fill="#a7f3d0" font-family="ui-monospace, monospace" font-size="9">SHA-256 Cert</text>
+
+    <!-- Output 5B -->
+    <rect x="524" y="112" width="106" height="48" rx="8" fill="#21180e" stroke="#f4be57" stroke-opacity="0.8"/>
+    <text x="577" y="133" fill="#f4be57" font-size="11.5" font-weight="700">Exact FVM</text>
+    <text x="577" y="149" fill="#e7dac7" font-family="ui-monospace, monospace" font-size="9">OOD Fallback</text>
+  </g>
+
+  <text x="408" y="198" text-anchor="middle" fill="#f4be57" fill-opacity="0.85" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" letter-spacing="0.6">ONLINE ACTIVE-LEARNING REPLAY + CONFORMAL RECALIBRATION</text>
+
+  <!-- Animated Travelling Signal Pulses -->
+  <circle r="4.5" fill="#6ee7b7" filter="url(#dotGlow)">
+    <animateMotion dur="3.4s" repeatCount="indefinite" path="M 134,92 L 480,92 C 504,92 504,68 524,68"/>
+  </circle>
+  <circle r="4.5" fill="#f4be57" filter="url(#dotGlow)">
+    <animateMotion dur="4.4s" begin="1.2s" repeatCount="indefinite" path="M 134,92 L 480,92 C 504,92 504,136 524,136"/>
+  </circle>
+  <circle r="3.8" fill="#fff4d6" filter="url(#dotGlow)">
+    <animateMotion dur="3.6s" begin="0.6s" repeatCount="indefinite" path="M 578,162 C 578,196 244,196 244,126"/>
+  </circle>
+
+  <!-- RIGHT PANEL: Verified Empirical Failure-Elimination Bars (534px) -->
+  <rect x="665" y="1" width="534" height="218" rx="14" fill="url(#cardBg)" stroke="#d49b54" stroke-opacity="0.35" stroke-width="1.3"/>
+  <text x="689" y="30" fill="#f4be57" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="1.1">HOST-VERIFIED SAFETY &amp; ANTI-HACKING BENCHMARKS</text>
+
+  <!-- Metric Group 1: HTS Magnet Burnout False Clearances -->
+  <text x="689" y="60" fill="#e6dbcc" font-family="system-ui, sans-serif" font-size="12" font-weight="600">HTS Fusion Magnet Burnout False Clearances (37 OOD Burnouts)</text>
+  <rect x="689" y="68" width="380" height="14" rx="4" fill="#1d1814"/>
+  <rect x="689" y="68" width="308" height="14" rx="4" fill="url(#coralBar)"/>
+  <text x="1080" y="79" fill="#f87171" font-family="ui-monospace, monospace" font-size="11" font-weight="700">81.1% Soft-PINN</text>
+
+  <rect x="689" y="88" width="380" height="14" rx="4" fill="#1d1814"/>
+  <rect x="689" y="88" width="12" height="14" rx="4" fill="url(#emeraldBar)"/>
+  <text x="1080" y="99" fill="#6ee7b7" font-family="ui-monospace, monospace" font-size="11" font-weight="700">0.0% Periastra</text>
+
+  <!-- Metric Group 2: RLVR Red-Team Reward Hacking -->
+  <text x="689" y="132" fill="#e6dbcc" font-family="system-ui, sans-serif" font-size="12" font-weight="600">RLVR Red-Team Exploits Bypassing Verifier (190 Cheats · 9 Envs)</text>
+  <rect x="689" y="140" width="380" height="14" rx="4" fill="#1d1814"/>
+  <rect x="689" y="140" width="228" height="14" rx="4" fill="url(#coralBar)"/>
+  <text x="1080" y="151" fill="#f87171" font-family="ui-monospace, monospace" font-size="11" font-weight="700">60.0% Naive</text>
+
+  <rect x="689" y="160" width="380" height="14" rx="4" fill="#1d1814"/>
+  <rect x="689" y="160" width="12" height="14" rx="4" fill="url(#goldBar)"/>
+  <text x="1080" y="171" fill="#f4be57" font-family="ui-monospace, monospace" font-size="11" font-weight="700">0.0% Periastra</text>
+
+  <text x="689" y="201" fill="#9c8f7f" font-family="ui-monospace, monospace" font-size="10">All benchmarks reproducible locally via periastra-pnn &amp; periastra-rlvr (zero deps, float64)</text>
+</svg>
