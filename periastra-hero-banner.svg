@@ -104,7 +104,7 @@
 
     <!-- Role Subtitle -->
     <text x="0" y="114" fill="#e6dbcc" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="17" font-weight="500">Computational Physicist &amp; Multiphysics Engineer · University of Florence</text>
-    <text x="0" y="140" fill="#a89b8c" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14.5">Building flux-exact certified physics neural networks &amp; anti-gaming RLVR verifiers.</text>
+    <text x="0" y="140" fill="#a89b8c" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14.5">Flux-exact CFD/thermal digital twins, certified physics NNs &amp; anti-gaming RLVR.</text>
 
     <!-- 3 Luminous Verified Metric Cards -->
     <g transform="translate(0, 168)">
@@ -113,12 +113,12 @@
       <text x="14" y="46" fill="#f4be57" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="700">7.60e-15</text>
 
       <rect x="190" y="0" width="186" height="60" rx="9" fill="#120e0a" stroke="#57bfa1" stroke-opacity="0.45" stroke-width="1"/>
-      <text x="204" y="21" fill="#9c8f7f" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="0.7">PNN FALSE CLEARS</text>
-      <text x="204" y="46" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="700">0 / 200 (0%)</text>
+      <text x="204" y="21" fill="#9c8f7f" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="0.7">RLVR HACK RATE</text>
+      <text x="204" y="46" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="700">0 / 950 (0%)</text>
 
       <rect x="390" y="0" width="186" height="60" rx="9" fill="#120e0a" stroke="#d49b54" stroke-opacity="0.38" stroke-width="1"/>
-      <text x="404" y="21" fill="#9c8f7f" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="0.7">RLVR HACK RATE</text>
-      <text x="404" y="46" fill="#f4be57" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="700">0 / 190 (0%)</text>
+      <text x="404" y="21" fill="#9c8f7f" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="0.7">LIVE WORKBENCHES</text>
+      <text x="404" y="46" fill="#f4be57" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="700">57 · 162 CI</text>
     </g>
   </g>
 </svg>
