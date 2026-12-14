@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 132" width="1200" height="132" role="img" aria-label="Periastra Labs Live Automated Telemetry">
+  <defs>
+    <linearGradient id="telBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#130f0a"/>
+      <stop offset="50%" stop-color="#17120c"/>
+      <stop offset="100%" stop-color="#0d0b09"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1198" height="130" rx="12" fill="url(#telBg)" stroke="#d49b54" stroke-opacity="0.34" stroke-width="1.2"/>
+  <circle cx="24" cy="24" r="4.5" fill="#6ee7b7">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="38" y="28" fill="#f4be57" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1.1">LIVE AUTO-SYNCED TELEMETRY · PYPI · GITHUB ACTIONS · INSPIRE-HEP</text>
+  <text x="1174" y="28" text-anchor="end" fill="#9c8f7f" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">UPDATED 2026-12-14 21:53 UTC</text>
+
+  <!-- 5 Compact Telemetry Tiles -->
+  <g transform="translate(22, 46)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
+    <rect x="0" y="0" width="222" height="66" rx="8" fill="#0d0a08" stroke="#57bfa1" stroke-opacity="0.45"/>
+    <text x="14" y="22" fill="#9c8f7f" font-size="9.5">PYPI · PERIASTRA-RLVR</text>
+    <text x="14" y="48" fill="#6ee7b7" font-size="18" font-weight="700">v0.4.0 · LIVE</text>
+
+    <rect x="234" y="0" width="222" height="66" rx="8" fill="#0d0a08" stroke="#f4be57" stroke-opacity="0.45"/>
+    <text x="248" y="22" fill="#9c8f7f" font-size="9.5">PYPI · PERIASTRA-COOLOPS</text>
+    <text x="248" y="48" fill="#f4be57" font-size="18" font-weight="700">v0.9.0 · LIVE</text>
+
+    <rect x="468" y="0" width="222" height="66" rx="8" fill="#0d0a08" stroke="#57bfa1" stroke-opacity="0.45"/>
+    <text x="482" y="22" fill="#9c8f7f" font-size="9.5">FLAGSHIP REPOS CI</text>
+    <text x="482" y="48" fill="#6ee7b7" font-size="18" font-weight="700">4/4 PASSING</text>
+
+    <rect x="702" y="0" width="222" height="66" rx="8" fill="#0d0a08" stroke="#d49b54" stroke-opacity="0.45"/>
+    <text x="716" y="22" fill="#9c8f7f" font-size="9.5">INSPIRE-HEP (2052015)</text>
+    <text x="716" y="48" fill="#f4be57" font-size="18" font-weight="700">14 PAPERS</text>
+
+    <rect x="936" y="0" width="220" height="66" rx="8" fill="#0d0a08" stroke="#57bfa1" stroke-opacity="0.45"/>
+    <text x="950" y="22" fill="#9c8f7f" font-size="9.5">AUTOMATED PHYSICS CI</text>
+    <text x="950" y="48" fill="#6ee7b7" font-size="18" font-weight="700">162 TESTS OK</text>
+  </g>
+</svg>
