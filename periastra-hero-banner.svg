@@ -70,16 +70,17 @@
 
   <!-- Bottom-Right Travelling Physics Wave & Safety Wall -->
   <g transform="translate(700, 228)">
-    <line x1="0" y1="14" x2="452" y2="14" stroke="#f87171" stroke-opacity="0.72" stroke-width="1.2" stroke-dasharray="5 4"/>
-    <text x="450" y="9" text-anchor="end" fill="#f87171" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" letter-spacing="0.6">SAFETY WALL · ZERO FALSE CLEARANCES</text>
-    <path d="M 0,72 C 86,70 140,44 212,34 C 284,24 334,66 452,72" fill="none" stroke="#f87171" stroke-opacity="0.58" stroke-width="1.6" stroke-dasharray="4 4"/>
-    <path d="M 0,72 C 86,70 140,14 212,4 C 284,-6 334,64 452,72 L 452,78 L 0,78 Z" fill="url(#waveFill)"/>
-    <path d="M 0,72 C 86,70 140,14 212,4 C 284,-6 334,64 452,72" fill="none" stroke="url(#goldGrad)" stroke-width="2.5" filter="url(#softGlow)">
+    <line x1="0" y1="22" x2="452" y2="22" stroke="#f87171" stroke-opacity="0.72" stroke-width="1.2" stroke-dasharray="5 4"/>
+    <path d="M 0,76 C 86,74 140,48 212,38 C 284,28 334,70 452,76" fill="none" stroke="#f87171" stroke-opacity="0.58" stroke-width="1.6" stroke-dasharray="4 4"/>
+    <path d="M 0,76 C 86,74 140,18 212,8 C 284,-2 334,68 452,76 L 452,82 L 0,82 Z" fill="url(#waveFill)"/>
+    <path d="M 0,76 C 86,74 140,18 212,8 C 284,-2 334,68 452,76" fill="none" stroke="url(#goldGrad)" stroke-width="2.5" filter="url(#softGlow)">
       <animate attributeName="stroke-opacity" values="0.82;1;0.82" dur="3.4s" repeatCount="indefinite"/>
     </path>
     <circle r="4" fill="#fff7e2" filter="url(#softGlow)">
-      <animateMotion dur="4.5s" repeatCount="indefinite" path="M 0,72 C 86,70 140,14 212,4 C 284,-6 334,64 452,72"/>
+      <animateMotion dur="4.5s" repeatCount="indefinite" path="M 0,76 C 86,74 140,18 212,8 C 284,-2 334,68 452,76"/>
     </circle>
+    <rect x="266" y="0" width="186" height="17" rx="4" fill="#140b0a" fill-opacity="0.92" stroke="#f87171" stroke-opacity="0.45" stroke-width="0.9"/>
+    <text x="446" y="12" text-anchor="end" fill="#fca5a5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.8" font-weight="600" letter-spacing="0.5">SAFETY WALL · 0 FALSE CLEARS</text>
   </g>
 
   <!-- LEFT EDITORIAL TYPOGRAPHY -->
